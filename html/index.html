@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="软件激活授权价格、使用前置条件与 QQ 联系方式。">
+  <title>软件激活授权价格</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <h1>软件激活授权</h1>
+      <p>价格说明、使用前准备和购买联系信息</p>
+    </header>
+
+    <section aria-labelledby="price-title">
+      <h2 id="price-title">授权价格</h2>
+      <div class="price-list">
+        <article class="price-item">
+          <h3>年度授权</h3>
+          <p class="price">188 元 / 年</p>
+          <p>包含授权期内的软件更新与维护。</p>
+          <p class="price-tip">按照每14天使用一次，每年可以用26次，相当于每一次7.23元，相当划算。</p>
+        </article>
+        <article class="price-item">
+          <h3>永久授权</h3>
+          <p class="price">666 元</p>
+          <p>永久使用，包含软件更新与维护。</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="requirements-title">
+      <h2 id="requirements-title">使用前请先确认</h2>
+      <ol class="requirements">
+        <li>
+          <h3>尽量使用本地账户登录 Windows</h3>
+          <p>使用本地账户可以正常使用 Windows Hello。如果使用 Microsoft 账户登录并设置了 Windows Hello，每次重置后 Windows Hello 都会失效，需要重新设置，比较麻烦。</p>
+        </li>
+        <li>
+          <h3>请务必提前关闭 BitLocker</h3>
+          <p>开始使用软件前，请检查并提前关闭 BitLocker。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="contact-title" class="contact">
+      <h2 id="contact-title">购买激活码与售后</h2>
+      <p>有意购买，请添加 QQ 联系。</p>
+      <div class="qq-line">
+        <strong>QQ：412634610</strong>
+        <button type="button" class="copy-button" data-copy="412634610">复制 QQ 号</button>
+        <span class="qr-hover">
+          <button type="button" class="copy-button qr-button" aria-expanded="false" aria-controls="qq-qr">查看 QQ 二维码</button>
+          <span class="qr-popover" id="qq-qr"><img src="qq-412634610.webp" alt="QQ 好友二维码，QQ 号 412634610"></span>
+        </span>
+      </div>
+      <p class="copy-status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
